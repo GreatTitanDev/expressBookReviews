@@ -1,1 +1,1 @@
-{"message":"User successfully logged in","accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRpdGFuIiwiaWF0IjoxNzk2Mzg5OTQxLCJleHAiOjE3OTYzOTM1NDF9.B4dAGAAO0yuzVNUt-lIUE9GmyZ5m7oNxSB7Po1S-tdw"}
+{"message":"User successfully logged in","accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRpdGFuMiIsImlhdCI6MTc5NjM5MTA0MSwiZXhwIjoxNzk2Mzk0NjQxfQ.vHq4roOJ8snHYS7SLipQSSnVYn73IkiHj7GbLoQRzOg"}
