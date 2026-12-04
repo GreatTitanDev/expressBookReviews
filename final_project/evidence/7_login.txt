@@ -1,0 +1,1 @@
+{"message":"User successfully logged in","accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRpdGFuIiwiaWF0IjoxNzk2Mzg5OTQxLCJleHAiOjE3OTYzOTM1NDF9.B4dAGAAO0yuzVNUt-lIUE9GmyZ5m7oNxSB7Po1S-tdw"}
